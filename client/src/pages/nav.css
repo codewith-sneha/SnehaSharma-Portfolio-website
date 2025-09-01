@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{
+  width: 100vw;
+  overflow-x: hidden;
+}
+.nav-border{
+  border-bottom: 2px black solid;
+  border-radius: 50%;
+}
+.nav-border:hover{
+  border-bottom: 2px white solid;
+  border-radius: 50%;
+}
+.nav-check{
+display: none;
+}
+.check-label{
+display: none;
+cursor: pointer;
+}
+@media screen and (max-width:870px) {
+  .check-label{
+    display: block;
+    margin-right: 30px;
+  }
+  .nav-link{
+    flex-direction: column;
+    position: fixed;
+    top: 70px;
+    width: 40%;
+    background-color: black;
+    right: -45%;
+    transition: 0.4s ease-in;
+    align-items: center;
+    margin: 5px;
+    border-radius: 10%;
+    padding: 40px;
+    gap: 10;
+  }
+  .nav-check:checked ~ .nav-link{
+    right: 1px;
+  }
+}

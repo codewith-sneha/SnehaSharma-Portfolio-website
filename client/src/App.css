@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.nav-check{
+    display: none;
+    }
+    .check-label{
+    display: none;
+    cursor: pointer;
+    }
+    
+    @media screen and (max-width:999px) {
+        .mobile-nav-link{
+            display: none;
+        }
+        .mobile-nav{
+            display: block !important;
+        }
+      .check-label{
+        display: block !important;
+        
+      }
+      
+      
+      
+    }
+
+   @media screen and (min-width:1000px) {
+    .mobile-nav{
+        display: none !important;
+    }
+   }
+   

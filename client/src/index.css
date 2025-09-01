@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Beginner:wght@400..700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.poppins {
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+.main-heading{
+  font-family: "Edu VIC WA NT Beginner", cursive;
+}
+.heading{
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+.sticky-nav{
+  position: sticky !important;
+  z-index: 20 !important;
+  top: 0 !important;
+}
+@media screen and (max-width:1000px) {
+  .media-about{
+flex-direction: column;
+width: 80vw !important;
+gap: 15px;
+
+  }
+  .media-para p{
+    margin: 0 2px;
+    padding: 4px;
+  }
+  .media-para{
+    width:75vw;
+    margin-bottom: 8px;
+  }
+  .media-about-section{
+    padding:5px;
+    padding-top: 17px;
+    margin: 8px 3px;
+    gap: 25px;
+  }
+  .media-about-section h1{
+font-size: 43px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+  }
+  .about-div{
+    margin:auto;
+    width: 90vw !important;
+  }
+  .about-div img{
+    height:200px;
+    width: 200px;
+    border-radius: 20%;
+  }
+  .sidebar{
+    display: none;
+  }
+  .media-education{
+    width: 85vw;
+  }
+  .media-tech{
+    width: 85vw;
+  }
+  .media-contact{
+    width: 85vw;
+  }
+  .contact-form{
+    width: 70vw !important;
+  }
+  .tech-language-media{
+    width: 80vw;
+  }
+  .media-project{
+    width: 85vw;
+  }
+  .media-card{
+    grid-template-columns: 2 !important;
+  }
+}
+@media screen and (max-width:1300px) {
+.media-card{
+  display: grid; /* Ensure the element is using grid layout */
+  grid-template-columns: repeat(2, 1fr) !important; /* Set up two equal-width columns */
+  grid-column: span 2 !important;
+}
+.tech-grid{
+  display: grid; /* Ensure the element is using grid layout */
+  grid-template-columns: repeat(3, 2fr) !important; /* Set up two equal-width columns */
+  grid-column: span 3 !important;
+}
+}
+
+@media screen and (max-width:750px) {
+  .media-card{
+    display: grid; /* Ensure the element is using grid layout */
+    grid-template-columns: repeat(1, 1fr) !important; /* Set up two equal-width columns */
+    grid-column: span 1 !important;
+  }
+  .tech-grid{
+    display: grid; /* Ensure the element is using grid layout */
+    grid-template-columns: repeat(2, 2fr) !important; /* Set up two equal-width columns */
+    grid-column: span 2 !important;
+  }
+ 
+  .media-card .card{
+margin:5px auto ;
+width: 350px;
+  }
+  }
+
+.shadow{
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+.input-border:focus{
+  outline: 3px solid rgb(122, 166, 233);
+}
+.footer-shadow{
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+}
+.nav-link .active{
+color: blue;
+border-left: 2px blue solid;
+padding-left: 2px;
+}
+.nav-link{
+  padding-left: 2px;
+}
+
+
+@media screen and (max-width:445px) {
+  .media-project .card{
+    width: 80vw;
+  }
+  .contact-form{
+    width: 75vw;
+  }
+  .media-contact .contact{
+gap: 2px;
+  }
+  .contact-form input , textarea{
+    width: 60vw !important;
+  }
+  
+}

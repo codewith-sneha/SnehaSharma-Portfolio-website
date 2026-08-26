@@ -21,7 +21,7 @@ window+. for emoji
             <h1 className="text-3xl capitalize text-blue-800">
               <Typewriter
                 options={{
-                  strings: ["React.js Developer","Frontend Developer @Rein Games"],
+                  strings: ["IGDTUW Rank 5 | NIMCET AIR 226","Ex-Developer @Rein Games","AI Enthusiast"],
                   autoStart: true,
                   loop: true,
                 }}

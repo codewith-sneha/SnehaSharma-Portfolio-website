@@ -44,9 +44,9 @@ export default function Sidebar() {
       <div className="flex-grow p-8 overflow-y-auto">
         <Home />
         <About toggle={toggle} />
-        <Education/>
         <Techstack/>
         <Project/>
+        <Education/>
         <Contact/>
         <Fade up>
         <footer className="text-2xl capitalize text-gray-800 text-center w-full pt-4">made with sneha sharma &copy; 2024</footer>

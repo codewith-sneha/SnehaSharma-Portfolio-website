@@ -2,6 +2,9 @@ import React from "react";
 import { Slide,Flip,Fade } from "react-reveal";
 import logo from '../assets/logo.jpeg';
 import toast, { Toaster } from "react-hot-toast";
+import shopping from '../assets/shopping.jpeg';
+import chatbot from '../assets/chatbot.jpeg';
+import contactDairy from '../assets/contactDiary.jpeg'
 
 export default function Project() {
   const notify = () =>
@@ -10,6 +13,22 @@ export default function Project() {
     });
   const projects = [
     {
+      title: "GPTify",
+      description: "AI-chatbot using gemini api key ",
+      role: "full stack",
+      stack: "MERN Stack Project",
+      image: chatbot,
+      link:"https://ai-chatbot-five-kappa-39.vercel.app/",
+    },
+    {
+      title: "Shopingo",
+      description: "Ecommerce website",
+      role: "full stack",
+      stack: "MERN Stack Project",
+      image: shopping,
+      link:"https://shopingo-six.vercel.app/",
+    },
+    {
       title: "My First Step",
       description: "Kindergarten website",
       role: "Front-end Developer",
@@ -17,6 +36,15 @@ export default function Project() {
       image: logo,
       link:"https://my-firststep.com/",
     },
+    {
+      title: "Contact Diary",
+      description: "MERN-STACK website (crud functions)",
+      role: "MERN Stack dev",
+      stack: "MERN Stack Project",
+      image: contactDairy,
+      link:"https://contact-diary-1234.netlify.app/login",
+    },
+    
     {
       title: "Sneha Sharma",
       description: "My Portfolio",

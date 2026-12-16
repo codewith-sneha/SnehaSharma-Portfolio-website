@@ -1,31 +1,32 @@
-import { useState } from 'react'
-import './App.css';
-import Nav from './pages/Nav';
-import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
-import Home from './pages/Home';
-import Project from './pages/Project';
-import About from './pages/About';
-import Contact from './pages/Contact';
-import Sidebar from './pages/Sidebar';
-import MobileNav from './pages/MobileNav';
+import Nav from './components/Nav'
+import Hero from './components/Hero'
+import Projects from './components/Projects'
+import Experience from './components/Experience'
+import Skills from './components/Skills'
+import Education from './components/Education'
+import Research from './components/Research'
+import Contact from './components/Contact'
+import Footer from './components/Footer'
+import CursorRing from './components/CursorRing'
 
-function App() {
-
+export default function App() {
   return (
     <>
-    {/* <Router>
-     <Sidebar/>
-      <Routes>
-        <Route path='/' element={<Home/>}></Route>
-        <Route path='/About' element={<About/>}></Route>
-        <Route path='/Project' element={<Project/>}></Route>
-        <Route path='/Contact' element={<Contact/>}></Route>
-      </Routes>
-    </Router> */}
-    <Sidebar className="sticky-nav"/>
-
+      <a href="#work" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-lg focus:bg-cyan focus:px-4 focus:py-2 focus:text-cyan-ink">
+        Skip to projects
+      </a>
+      <CursorRing />
+      <Nav />
+      <main>
+        <Hero />
+        <Projects />
+        <Experience />
+        <Skills />
+        <Education />
+        <Research />
+        <Contact />
+      </main>
+      <Footer />
     </>
   )
 }
-
-export default App

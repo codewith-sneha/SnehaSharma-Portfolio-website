@@ -5,9 +5,7 @@ export const site = {
   email: 'imsnehasharma0326@gmail.com',
   github: 'https://github.com/codewith-sneha/',
   linkedin: 'https://www.linkedin.com/in/sneha-sharma-03s26/',
-  // After you add your resume to client/public (for example Sneha_Sharma_Resume.pdf),
-  // set this to '/Sneha_Sharma_Resume.pdf'. While it is empty, the Resume buttons stay hidden.
-  resumeUrl: '',
+  resumeUrl: '/Sneha_Sharma_Resume.pdf',
 }
 
 export const nav = [
@@ -42,7 +40,7 @@ export const graph = {
     { id: 'fastapi', type: 'skill', label: 'FastAPI', x: 330, y: 445, r: 12, blurb: 'The API behind the AI Learning Assistant.' },
     { id: 'research', type: 'doing', label: 'Research', x: 320, y: 40, r: 18, blurb: 'Best Paper Award and a Bloomsbury publication on women entrepreneurship.' },
     { id: 'hackathons', type: 'doing', label: 'Hackathons', x: 400, y: 90, r: 22, blurb: 'Top 8 finish with the AI Learning Assistant.' },
-    { id: 'sih', type: 'doing', label: 'SIH', x: 480, y: 200, r: 20, blurb: 'Smart India Hackathon, the national problem-solving competition.' },
+    { id: 'sih', type: 'doing', label: 'SIH', x: 480, y: 200, r: 20, blurb: 'Cleared the internal round of Smart India Hackathon 2026, Problem Statement 09 (Manganese Operations, MOIL).' },
     { id: 'ml', type: 'doing', label: 'Learning ML and AI', x: 450, y: 330, r: 28, blurb: 'Studying machine learning and AI, building on Python and the Gemini API.' },
   ],
   // Pairs that light up together.
@@ -127,11 +125,10 @@ export const experience = [
     role: 'Game Developer',
     period: 'August 2024 to August 2025',
     bullets: [
-      'Built the main portrait lobby for Magicland, a real-money gaming product, and owned its screen logic and flow, using Cocos Creator and TypeScript.',
-      'Designed how the lobby is put together from cards and panels, and rebuilt the app flow from landscape-only to portrait, from the opening screens through game and theme selection.',
-      'Connected the lobby to backend services for live player counts, lobby content, and connections between players and into games.',
-      'Used Android Studio to build and test the app and to add native Android features, such as calendar integration.',
-      'Worked in a team using Git on Bitbucket.',
+      'Main developer, working with one mentor, on the portrait lobby for Magicland, a real-money gaming product used by thousands of players, owning its screen logic and flow in Cocos Creator and TypeScript.',
+      'Converted 20+ lobby screens and flows from landscape to portrait, from the opening screens through game and theme selection, including the Teen Patti game variants.',
+      'Built the lobby from reusable cards and panels, with all data (live player counts, lobby content and player connections) coming from backend services.',
+      'Used Android Studio to build and test the app and to add native Android features, such as calendar integration. Used Git and Bitbucket for version control.',
     ],
     stack: ['Cocos Creator', 'TypeScript', 'Android Studio', 'Git', 'Bitbucket'],
   },

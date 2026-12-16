@@ -47,8 +47,8 @@ function LectureDiagram() {
       <text x="24" y="356" fill="#9AA1CC" fontFamily="Inter, sans-serif" fontSize="22">Not watched yet: locked</text>
 
       <rect x="416" y="24" width="200" height="140" rx="12" fill="#12153A" stroke="#6EE7F9" />
-      <text x="432" y="56" fill="#6EE7F9" fontFamily="Inter, sans-serif" fontSize="17" letterSpacing="1.5">CHECKPOINT</text>
-      <text x="432" y="92" fill="#E8EBFA" fontFamily="Space Grotesk, sans-serif" fontSize="24" fontWeight="600">Quick quiz</text>
+      <text x="432" y="56" fill="#6EE7F9" fontFamily="Inter, sans-serif" fontSize="17" letterSpacing="1.5">ASK A DOUBT</text>
+      <text x="432" y="92" fill="#E8EBFA" fontFamily="Space Grotesk, sans-serif" fontSize="24" fontWeight="600">At 14:30</text>
       <rect x="432" y="108" width="168" height="16" rx="8" fill="#0E1020" />
       <rect x="432" y="132" width="168" height="16" rx="8" fill="#0E1020" />
 

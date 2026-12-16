@@ -67,11 +67,11 @@ export const projects = [
     kicker: 'Hackathon, top 8 finish',
     title: 'AI Learning Assistant',
     summary:
-      'An AI video learning assistant that turns passive lectures into active learning. It pauses at checkpoints and asks questions based only on what the student has already watched.',
+      'An AI learning assistant for video lectures. A student pauses, asks a doubt, and gets a cited answer grounded in the lecture they have watched and in permitted study materials.',
     points: [
-      'Answers come only from the part of the lecture already watched, so nothing is spoiled.',
-      'Pauses at checkpoints with multiple-choice questions and cited answers.',
-      'A Chrome extension adds the assistant as a sidebar on YouTube.',
+      'Answers use only the lecture up to the current timestamp, so upcoming topics are not revealed.',
+      'Searches lecture transcripts and PDF notes, with citations that jump to the timestamp.',
+      'Quizzes with scores and weak topics, an AI mock interview, and a Chrome extension for YouTube.',
     ],
     stack: ['FastAPI', 'Python', 'Qdrant', 'Gemini', 'RAG'],
     live: 'https://ai-learning-assistant-alpha.vercel.app/',
@@ -201,7 +201,7 @@ export const caseStudies = [
     flow: [
       { label: 'Ingest', text: 'Transcripts, PDFs and slides are split into chunks that keep their start and end times.' },
       { label: 'Embed and store', text: 'Each chunk is embedded and saved in Qdrant with its time range and source.' },
-      { label: 'Scoped search', text: 'A question searches only chunks that end at or before the student\'s pause time.' },
+      { label: 'Scoped search', text: 'A question searches only chunks that end at or before the current playback time.' },
       { label: 'Second check', text: 'The same rule is checked again in code before any text reaches the model.' },
       { label: 'Answer', text: 'Gemini answers from those chunks only, with citations such as the video timestamp.' },
     ],
@@ -223,12 +223,16 @@ export const caseStudies = [
         text: 'Simple rules pick the task (answer, example, summary, quiz, compare) before retrieval, so routing needs no extra LLM call.',
       },
       {
+        title: 'Quizzes are prepared early',
+        text: 'Quizzes are generated in the background as the student nears the end of the lecture and cached, so the final assessment opens without a long wait.',
+      },
+      {
         title: 'Built for a free server',
         text: 'Embeddings use fastembed (ONNX) instead of PyTorch to fit in the 512 MB memory of a free Render instance. Gemini calls retry with backoff and then fall back to a second model.',
       },
     ],
     limits: [
-      'Only chunks that have fully ended count as watched, so the sentence being spoken at the pause point is not searchable until it finishes.',
+      'Only chunks that have fully ended count as watched, so the sentence being spoken at the current timestamp is not searchable until it finishes.',
       'Intent routing uses simple rules. It is fast and cheap, but unusual phrasing can fall back to the default answer mode.',
       'Answer quality depends on the transcript. Lectures without a good transcript need a speech-to-text step first.',
     ],

@@ -60,6 +60,64 @@ function LectureDiagram() {
   )
 }
 
+
+// Component diagrams drawn from each project's real code, shown until a screenshot is added.
+function Box({ x, y, title, sub, accent }) {
+  const w = 140
+  const h = 68
+  return (
+    <g>
+      <rect x={x} y={y} width={w} height={h} rx="10" fill="#0E1020" stroke={accent ? '#6EE7F9' : '#2B3060'} strokeWidth={accent ? 1.8 : 1.2} />
+      <text x={x + w / 2} y={y + 29} textAnchor="middle" fill="#E8EBFA" fontFamily="Space Grotesk, sans-serif" fontSize="21" fontWeight="600">
+        {title}
+      </text>
+      <text x={x + w / 2} y={y + 53} textAnchor="middle" fill="#B8BEE0" fontFamily="Inter, sans-serif" fontSize="15.5">
+        {sub}
+      </text>
+    </g>
+  )
+}
+
+function Arrow({ x1, y1, x2, y2 }) {
+  return <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="#6EE7F9" strokeWidth="2" markerEnd="url(#arrow)" opacity="0.85" />
+}
+
+function FlowDiagram({ id, title }) {
+  const gptify = id === 'gptify'
+  return (
+    <svg viewBox="0 0 520 325" className="block h-full w-full rounded-xl border border-[#1B1F40] bg-deep" role="img" aria-label={`${title} architecture diagram`}>
+      <defs>
+        <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#6EE7F9" />
+        </marker>
+      </defs>
+      {gptify ? (
+        <>
+          <Box x={10} y={128} title="React app" sub="Chat UI" />
+          <Box x={190} y={128} title="Express API" sub="JWT check" accent />
+          <Box x={370} y={34} title="Gemini" sub="gemini-2.5-flash" />
+          <Box x={370} y={222} title="MongoDB" sub="Users and chats" />
+          <Arrow x1={152} y1={162} x2={186} y2={162} />
+          <Arrow x1={332} y1={146} x2={402} y2={106} />
+          <Arrow x1={332} y1={178} x2={402} y2={218} />
+        </>
+      ) : (
+        <>
+          <Box x={10} y={34} title="Storefront" sub="React" />
+          <Box x={10} y={222} title="Admin panel" sub="React" />
+          <Box x={190} y={128} title="Express API" sub="JWT, admin guard" accent />
+          <Box x={370} y={34} title="MongoDB" sub="Users, products" />
+          <Box x={370} y={222} title="Cloudinary" sub="Product images" />
+          <Arrow x1={134} y1={106} x2={200} y2={124} />
+          <Arrow x1={134} y1={218} x2={200} y2={200} />
+          <Arrow x1={332} y1={146} x2={402} y2={106} />
+          <Arrow x1={332} y1={178} x2={402} y2={218} />
+        </>
+      )}
+    </svg>
+  )
+}
+
 export default function ProjectVisual({ project }) {
   const shot = findShot(project.id)
   return (
@@ -68,6 +126,8 @@ export default function ProjectVisual({ project }) {
         <img src={shot} alt={`Screenshot of ${project.title}`} width="1280" height="800" loading="lazy" className="h-full w-full rounded-xl border border-[#1B1F40] object-cover object-top" />
       ) : project.visual === 'lecture' ? (
         <LectureDiagram />
+      ) : project.visual === 'flow' ? (
+        <FlowDiagram id={project.id} title={project.title} />
       ) : (
         <BrowserFrame title={project.title} domain={project.domain} />
       )}

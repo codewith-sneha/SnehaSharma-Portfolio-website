@@ -16,6 +16,11 @@ export default function Research() {
         <h3 className="m-0 font-display text-2xl font-bold leading-snug">{research.title}</h3>
         <p className="mb-0 mt-3 text-sm text-faint">{research.venue}. {research.guide}.</p>
         <p className="mb-0 mt-4 text-[15px] text-soft">{research.summary}</p>
+        {research.publicationUrl && (
+          <a className="link-cyan mt-4 text-sm" href={research.publicationUrl} target="_blank" rel="noopener noreferrer">
+            View publication <span aria-hidden="true">&#8599;</span>
+          </a>
+        )}
       </Reveal>
     </Section>
   )

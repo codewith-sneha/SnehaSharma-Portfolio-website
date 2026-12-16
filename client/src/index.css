@@ -29,6 +29,12 @@
   .chip {
     @apply rounded-full border border-[#2B3060] px-3 py-1 text-xs text-soft;
   }
+  .chip-core {
+    @apply border-cyan/80 bg-cyan/10 text-white;
+  }
+  .chip-learning {
+    @apply border-dashed border-violet/60;
+  }
   .kicker {
     @apply text-xs font-medium uppercase tracking-[0.1em] text-faint;
   }
@@ -38,6 +44,16 @@
   .link-cyan {
     @apply inline-flex items-center gap-1 font-medium text-cyan transition-opacity hover:opacity-80;
   }
+}
+
+details.case > summary::-webkit-details-marker {
+  display: none;
+}
+details.case[open] > summary .case-chevron {
+  transform: rotate(180deg);
+}
+.case-chevron {
+  transition: transform 0.2s ease;
 }
 
 .reveal {

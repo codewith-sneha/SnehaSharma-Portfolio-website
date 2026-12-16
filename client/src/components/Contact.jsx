@@ -19,7 +19,7 @@ export default function Contact() {
 
   return (
     <section id="contact" className="border-t border-edge2">
-      <Reveal className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-10 px-5 py-16 sm:px-8 sm:py-20">
+      <Reveal className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-10 px-5 py-12 sm:px-8 sm:py-16">
         <div className="min-w-0 flex-1 basis-96">
           <h2 className="m-0 font-display text-4xl font-bold leading-tight sm:text-5xl">{contact.heading}</h2>
           <p className="mb-0 mt-3 max-w-xl text-soft">{contact.text}</p>

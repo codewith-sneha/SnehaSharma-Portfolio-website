@@ -1,5 +1,6 @@
 import { projects, moreProjects } from '../data/content'
 import { useTilt } from '../hooks'
+import CaseStudies from './CaseStudies'
 import ProjectVisual from './ProjectVisual'
 import Reveal from './Reveal'
 import Section from './Section'
@@ -51,6 +52,7 @@ export default function Projects() {
           </Reveal>
         ))}
       </div>
+      <CaseStudies />
       <p className="mb-0 mt-8 text-[15px] text-faint">
         {moreProjects.text}{' '}
         <a className="link-cyan" href={moreProjects.href} target="_blank" rel="noopener noreferrer">

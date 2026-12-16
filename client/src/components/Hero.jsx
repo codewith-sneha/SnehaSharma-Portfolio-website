@@ -10,6 +10,10 @@ export default function Hero() {
           {hero.headlineStart} <span className="text-cyan">{hero.headlineAccent}</span>
         </h1>
         <p className="m-0 max-w-xl text-lg text-soft">{hero.description}</p>
+        <p className="m-0 flex max-w-xl items-start gap-2.5 text-[15px] font-medium text-white">
+          <span className="mt-[7px] h-2 w-2 shrink-0 rounded-full bg-cyan" aria-hidden="true" />
+          {hero.availability}
+        </p>
         <div className="flex flex-wrap gap-3">
           <a href="#work" className="rounded-full bg-cyan px-6 py-3 font-semibold text-cyan-ink transition-transform hover:-translate-y-0.5">
             View projects

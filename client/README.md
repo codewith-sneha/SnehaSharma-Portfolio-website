@@ -16,7 +16,9 @@ npm run build    # production build, output in client/dist
 Every word on the site lives in `client/src/data/content.js`. Change the text there; no component edits are needed.
 
 - **Resume:** the PDF is `client/public/Sneha_Sharma_Resume.pdf`. To update it, replace that file and keep the same name.
-- **Project screenshots:** add `gptify.png`, `shopingo.png` or `ai-learning-assistant.png` to `client/src/assets/projects`. The file name must match the project `id` in `content.js`. Until a screenshot exists, the card shows a clean placeholder frame.
+- **Project screenshots:** add `gptify.png`, `shopingo.png` or `ai-learning-assistant.png` to `client/src/assets/projects`. The file name must match the project `id` in `content.js`. Until a screenshot exists, the card shows an architecture diagram for that project.
+- **Engineering notes:** the `caseStudies` list in `content.js` holds the expandable notes under the project cards.
+- **Research link:** put the official publication or certificate URL in `research.publicationUrl`. While it is empty, no link is shown.
 - **Skills graph:** the `graph` block in `content.js` holds the points and which ones light up together.
 
 ## Accessibility and performance
